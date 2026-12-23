@@ -40,3 +40,7 @@ block-list-commands: true
 suppress-death-message-if-killer-invisible-or-disguised: true
 anonymize-death-message-if-victim-invisible-or-disguised: true
 ```
+
+## License
+
+This project is licensed under the [GNU General Public License v3.0](LICENSE).
