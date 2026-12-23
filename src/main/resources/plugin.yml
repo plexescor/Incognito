@@ -1,0 +1,14 @@
+name: Incognito
+version: '1.0.0'
+main: com.plexescor.incognito.IncognitoPlugin
+api-version: '26.4.1'
+description: Hides player count, tab list, join/leave messages, console logs, /list commands, and masked kill attribution.
+commands:
+  incognito:
+    description: Reload Incognito configuration.
+    usage: /incognito reload
+    permission: incognito.admin
+permissions:
+  incognito.admin:
+    description: Allows reloading Incognito configuration.
+    default: op

@@ -1,0 +1,37 @@
+# Incognito Configuration
+# Every option defaults to true and can be toggled independently.
+# Run /incognito reload to apply changes without restarting the server.
+
+# Sets the online player count in the multiplayer server list to 0.
+hide-player-count-in-server-list: true
+
+# Clears the player names shown when hovering over the player count in the server list.
+hide-player-names-in-server-list-hover: true
+
+# Hides all other connected players from each player's in-game Tab list.
+# Toggling this with /incognito reload updates the Tab list immediately for online players.
+hide-tab-list: true
+
+# Hides join messages from chat when players connect.
+disable-join-messages: true
+
+# Hides leave/quit messages from chat when players disconnect.
+disable-leave-messages: true
+
+# Hides login, join, leave, and disconnect lines from the server console and log files.
+hide-player-list-from-console-logging: true
+
+# Intercepts /list commands (and player-name tab-completions) so they always report 0 players.
+block-list-commands: true
+
+# When true, if a killer is invisible (Invisibility effect) or wearing a mob head
+# at the moment of the kill, the killer's name is removed from the death message
+# (e.g. "Steve was slain" instead of "Steve was slain by Alex").
+# All other deaths behave normally.
+suppress-death-message-if-killer-invisible-or-disguised: true
+
+# When true, if the dying player (victim) is invisible or wearing a mob head,
+# their name is replaced with "Someone" in the death message
+# (e.g. "Someone fell from a high place", "Someone was killed by Alex",
+# or "Someone was slain" if the killer is also masked).
+anonymize-death-message-if-victim-invisible-or-disguised: true
